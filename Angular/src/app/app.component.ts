@@ -1,19 +1,16 @@
-import { Component, ChangeDetectionStrategy } from '@angular/core';
+import { Component } from '@angular/core';
 
 import validationEngine from 'devextreme/ui/validation_engine';
 import notify from 'devextreme/ui/notify';
 
 import { Service, type Employee } from './app.service';
-import { DxFormModule } from 'devextreme-angular/ui/form';
-import { DxTextBoxModule } from 'devextreme-angular/ui/text-box';
-import { DxValidatorModule } from 'devextreme-angular/ui/validator';
+import { DxFormModule, DxTextBoxModule, DxValidatorModule } from 'devextreme-angular';
 
 @Component({
   imports: [DxFormModule, DxTextBoxModule, DxValidatorModule],
   selector: 'app-root',
   providers: [Service],
   templateUrl: './app.component.html',
-  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrls: ['./app.component.scss'],
 })
 export class AppComponent {
