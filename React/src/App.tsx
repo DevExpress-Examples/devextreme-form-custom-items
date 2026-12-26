@@ -1,5 +1,5 @@
 import { useCallback, useMemo, useState } from 'react';
-import 'devextreme/dist/css/dx.material.blue.light.compact.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.compact.css';
 import './App.css';
 
 import Form, { SimpleItem, ButtonItem, type FormTypes } from 'devextreme-react/form';
