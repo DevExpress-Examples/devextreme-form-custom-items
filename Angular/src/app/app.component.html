@@ -19,10 +19,10 @@
   <div *dxTemplate="let data of 'lastName'">
     <dx-text-box [(value)]="employee.LastName">
       <dx-validator validationGroup="formGroup">
-        <dxi-validation-rule
+        <dxi-validator-validation-rule
           type="required"
           message="LastName is required"
-        ></dxi-validation-rule>
+        ></dxi-validator-validation-rule>
       </dx-validator>
     </dx-text-box>
   </div>
